@@ -45,7 +45,7 @@ add_executable(pca_project
 )
 
 # Enlace de bibliotecas para PCA
-target_link_libraries(pca_project ${BLAS_LIBRARIES} ${LAPACK_LIBRARIES})
+target_link_libraries(pca_project lapacke ${BLAS_LIBRARIES} ${LAPACK_LIBRARIES})
 
 # Subproyecto: AutoDiff
 add_executable(autodiff_project
